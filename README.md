@@ -20,3 +20,9 @@ nusantara-recipe-ir/
 ├── evaluate.py                     # Perhitungan metrik evaluasi (DCG, nDCG, MRR, MAP)
 ├── requirements.txt                # Daftar pustaka Python yang dibutuhkan
 └── README.md                       # Dokumentasi proyek
+```
+## Sumber Data, Privasi, dan Panduan Antarmuka
+
+- **Dataset & Lisensi:** Korpus bersumber dari `Sultannn/id_recipe` di Hugging Face (lisensi MIT), dengan sampel deterministik 3.000 dokumen (`RANDOM_SEED = 42`).
+- **Privasi & Keamanan (UU PDP):** Sistem hanya mengindeks dan menampilkan konten resep dengan ID anonim (`REC_xxxx`) tanpa mengumpulkan data pribadi sensitif maupun profil pengguna, serta memproses kueri input secara aman.
+- **Menjalankan Antarmuka:** Jalankan `python -m streamlit run app.py` dari folder repositori lalu buka `http://localhost:8501` untuk menguji metode pencarian, bobot `alpha`, `Query Expansion`, dan `Top-K`.
