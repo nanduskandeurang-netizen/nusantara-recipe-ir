@@ -5,6 +5,10 @@ Sistem Temu Kembali Informasi (*Information Retrieval*) pada korpus 3.000 dokume
 ## Identitas Mahasiswa
 * **Nama:** Ferdi Nandus Tanggulungan
 * **NPM:** 24081010311
+* **Nama:** Fathur Razzaq
+* **NPM:** 24081010036
+* **Nama:** Bisma Satrio Bimantoro
+* **NPM:** 24081010298
 * **Program Studi:** Informatika — Fakultas Ilmu Komputer (Fasilkom), UPN "Veteran" Jawa Timur
 * **Mata Kuliah:** Information Retrieval (Evaluasi Akhir Semester)
 
